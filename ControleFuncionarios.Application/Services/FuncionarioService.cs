@@ -17,7 +17,6 @@ namespace ControleFuncionarios.Application.Services
 			_funcionarioRepository = funcionarioRepository;
 		}
 
-		// Adiciona um novo funcionário.
 		public async Task AddFuncionarioAsync(CreateFuncionarioDto funcionarioDto)
 		{
 			var funcionario = new Funcionario(
