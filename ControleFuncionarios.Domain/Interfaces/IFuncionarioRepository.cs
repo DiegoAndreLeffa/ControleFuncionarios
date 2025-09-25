@@ -4,7 +4,6 @@ using System.Threading.Tasks;
 
 namespace ControleFuncionarios.Domain.Interfaces
 {
-
     public interface IFuncionarioRepository
     {
         Task AddAsync(Funcionario funcionario);
